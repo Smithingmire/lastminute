@@ -1,0 +1,8 @@
+{
+  "name": "Chronos AI",
+  "description": "A futuristic AI-powered productivity companion that helps students, professionals, and entrepreneurs avoid missing deadlines, plan tasks, and beat procrastination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
